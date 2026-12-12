@@ -6,7 +6,7 @@ import {
   useWindowDimensions,
   View,
 } from "react-native";
-import { isCoverImageCategory, type ProductType } from "../data/products";
+import { type ProductType } from "../data/products";
 import { breakpoints, colors, radius, spacing, typography } from "../theme";
 import { formatIndex } from "../utils/formatIndex";
 import PriceBadge from "./menu/PriceBadge";
@@ -20,7 +20,6 @@ export default function ProductCard({ product, productIndex, onPress }: Props) {
   const { width } = useWindowDimensions();
   const isMobile = width < breakpoints.cardCompact;
   const isNarrow = width <= breakpoints.narrow;
-  const useCoverImage = isCoverImageCategory(product.category);
   const showDescription = product.category !== "bebidas";
 
   return (
@@ -43,7 +42,7 @@ export default function ProductCard({ product, productIndex, onPress }: Props) {
         <Image
           source={product.image}
           style={styles.image}
-          resizeMode={useCoverImage ? "cover" : "contain"}
+          resizeMode="cover"
           accessible
           accessibilityLabel={`Imagem de ${product.name}`}
         />

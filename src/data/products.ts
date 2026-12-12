@@ -1,34 +1,33 @@
 import type { ImageSourcePropType } from "react-native";
 
-import acompanhamentos from "../../assets/images/Acompanhamentos.jpg";
-import batatacompleta from "../../assets/images/batatacompleta.jpeg";
-import brasaguete from "../../assets/images/brasaguete.jpeg";
-import caribe from "../../assets/images/caribe.jpeg";
-import cocalata from "../../assets/images/cocalata.jpeg";
-import cocalatazero from "../../assets/images/cocalatazero.jpeg";
-import cocalitro from "../../assets/images/cocalitro.jpeg";
-import cocalitrozero from "../../assets/images/cocalitrozero.jpeg";
-import comboCuiudu from "../../assets/images/combo-cuiudu.jpeg";
-import comboRomeuJulieta from "../../assets/images/combo-romeuejulieta.jpeg";
-import cuiudu from "../../assets/images/cuiudu.jpeg";
-import cuiudutriplo from "../../assets/images/cuiudutriplo.jpeg";
-import guaranalata from "../../assets/images/guaranalata.jpeg";
-import guaranalatazero from "../../assets/images/guaranalatazero.jpeg";
-import guaranalitro from "../../assets/images/guaranalitro.jpeg";
-import nabrasaCheese from "../../assets/images/nabrasacheese.jpeg";
-import nabrasaPig from "../../assets/images/nabrasapig.jpeg";
-import nabrasaRings from "../../assets/images/nabrasarings.jpeg";
-import primeSalad from "../../assets/images/primesalad.jpeg";
-import shakeAcai from "../../assets/images/shakeacai.jpeg";
-import sucoMorango from "../../assets/images/sucomorango.jpeg";
-import sucoMorangoLeite from "../../assets/images/sucomorangocleite.jpeg";
-import supremoCheese from "../../assets/images/supremocheese.jpeg";
-import burguerpng from "../../assets/images/Xburguer.png";
-export const categoryIds = ["burger", "combos", "batatas", "bebidas"] as const;
+import BaguetePrime from "../../assets/images/BaguetePrime.png";
+import BatataCompleta from "../../assets/images/batatas/BatataCompleta.jpeg";
 
-export function isCoverImageCategory(categoryId: CategoryId): boolean {
-  return !["burger", "combos"].includes(categoryId);
-}
+import BatataSimples from "../../assets/images/batatas/BatataSimples.png";
+import CocaLata from "../../assets/images/bebidas/cocalata.jpeg";
+import CocaLataZero from "../../assets/images/bebidas/cocalatazero.jpeg";
+import CocaLitro from "../../assets/images/bebidas/cocalitro.jpeg";
+import CocaLitroZero from "../../assets/images/bebidas/cocalitrozero.jpeg";
+import GuaranaLata from "../../assets/images/bebidas/guaranalata.jpeg";
+import GuaranaLataZero from "../../assets/images/bebidas/guaranalatazero.jpeg";
+import GuaranaLitro from "../../assets/images/bebidas/guaranalitro.jpeg";
+import Limoneto from "../../assets/images/bebidas/Limoneto.png";
+import ShakeAcai from "../../assets/images/bebidas/shakeacai.jpeg";
+import SucoMorango from "../../assets/images/bebidas/sucomorango.jpeg";
+import SucoMorangoLeite from "../../assets/images/bebidas/sucomorangocleite.jpeg";
+import Brasaguete from "../../assets/images/Brasaguete.png";
+import Caribe from "../../assets/images/Caribe.png";
+import NabrasaCheese from "../../assets/images/Cheese.png";
+import ComboCuiudu from "../../assets/images/combos/combo-cuiudu.jpeg";
+import ComboRomeuJulieta from "../../assets/images/combos/combo-romeuejulieta.jpeg";
+import Cuiudu from "../../assets/images/CuiuduCardapio.png";
+import CuiuduTriplo from "../../assets/images/CuiuduTriplo.png";
+import Nabrasa from "../../assets/images/Nabrasa.png";
+import NabrasaRings from "../../assets/images/NabrasaRings.png";
+import NabrasaPig from "../../assets/images/Pig.png";
+import Salad from "../../assets/images/Salad.png";
+import Supremo from "../../assets/images/SupremoCardapio.png";
+export const categoryIds = ["burger", "combos", "batatas", "bebidas"] as const;
 
 export type CategoryId = (typeof categoryIds)[number];
 export type CategoryVariant = "paper" | "dark" | "compact";
@@ -92,7 +91,7 @@ export const products: ProductType[] = [
       "Molho Guedes",
     ],
     price: 24.99,
-    image: nabrasaPig,
+    image: NabrasaPig,
     category: "burger",
   },
   {
@@ -109,7 +108,7 @@ export const products: ProductType[] = [
       "Molho Guedes",
     ],
     price: 31.99,
-    image: supremoCheese,
+    image: Supremo,
     category: "burger",
   },
   {
@@ -126,7 +125,7 @@ export const products: ProductType[] = [
       "Molho Guedes",
     ],
     price: 22.99,
-    image: nabrasaCheese,
+    image: NabrasaCheese,
     category: "burger",
   },
   {
@@ -144,7 +143,7 @@ export const products: ProductType[] = [
       "Molho Guedes",
     ],
     price: 37.99,
-    image: cuiudutriplo,
+    image: CuiuduTriplo,
     category: "burger",
   },
   {
@@ -162,7 +161,7 @@ export const products: ProductType[] = [
       "Molho Guedes",
     ],
     price: 22.99,
-    image: primeSalad,
+    image: Salad,
     category: "burger",
   },
   {
@@ -180,7 +179,7 @@ export const products: ProductType[] = [
       "Molho Guedes",
     ],
     price: 29.99,
-    image: cuiudu,
+    image: Cuiudu,
     category: "burger",
   },
   {
@@ -197,7 +196,7 @@ export const products: ProductType[] = [
       "Molho Guedes",
     ],
     price: 22.99,
-    image: burguerpng,
+    image: Nabrasa,
     category: "burger",
   },
   {
@@ -214,11 +213,28 @@ export const products: ProductType[] = [
       "Molho Guedes",
     ],
     price: 24.99,
-    image: caribe,
+    image: Caribe,
     category: "burger",
   },
   {
     id: 9,
+    name: "Na Brasa Rings",
+    description:
+      "Pão de brioche, burguer de 145 gramas, cream cheese, onion rings, molho tarê e molho Guedes.",
+    ingredients: [
+      "Pão de brioche",
+      "Burguer 145 g",
+      "Cream cheese",
+      "Onion rings",
+      "Molho tarê",
+      "Molho Guedes",
+    ],
+    price: 21.99,
+    image: NabrasaRings,
+    category: "burger",
+  },
+  {
+    id: 10,
     name: "Brasaguete",
     description:
       "Pão estilo baguete, calabresa Josefina, molho barbecue, molho Guedes, queijo muçarela, cream cheese e bacon.",
@@ -232,24 +248,25 @@ export const products: ProductType[] = [
       "Bacon",
     ],
     price: 18.99,
-    image: brasaguete,
+    image: Brasaguete,
     category: "burger",
   },
   {
-    id: 10,
-    name: "Na Brasa Rings",
+    id: 27,
+    name: "Baguete Prime",
     description:
-      "Pão de brioche, burguer de 145 gramas, cream cheese, onion rings, molho tarê e molho Guedes.",
+      "Pão de baguete, mussarela, cream cheese, carne, barbecue, cebolinha e molho da casa.",
     ingredients: [
-      "Pão de brioche",
-      "Burguer 145 g",
+      "Pão de baguete",
+      "Mussarela",
       "Cream cheese",
-      "Onion rings",
-      "Molho tarê",
-      "Molho Guedes",
+      "Carne",
+      "Barbecue",
+      "Cebolinha",
+      "Molho da casa",
     ],
-    price: 21.99,
-    image: nabrasaRings,
+    price: 28,
+    image: BaguetePrime,
     category: "burger",
   },
   {
@@ -258,7 +275,7 @@ export const products: ProductType[] = [
     description: "Um Cuiudu com batata de 200 gramas, cheddar e bacon.",
     ingredients: ["1 Cuiudu", "Batata frita 200 g", "Cheddar", "Bacon"],
     price: 39.99,
-    image: comboCuiudu,
+    image: ComboCuiudu,
     category: "combos",
   },
   {
@@ -268,7 +285,7 @@ export const products: ProductType[] = [
       "Um Na Brasa, um Na Brasa Cheese e um refrigerante de 1 litro.",
     ingredients: ["1 Na Brasa", "1 Na Brasa Cheese", "Refrigerante 1 litro"],
     price: 49.9,
-    image: comboRomeuJulieta,
+    image: ComboRomeuJulieta,
     category: "combos",
   },
   {
@@ -277,7 +294,7 @@ export const products: ProductType[] = [
     description: "Porção de batata frita simples de 200 gramas.",
     ingredients: ["Batata frita 200 g"],
     price: 16.99,
-    image: acompanhamentos,
+    image: BatataSimples,
     category: "batatas",
   },
   {
@@ -287,7 +304,7 @@ export const products: ProductType[] = [
       "Porção de batata frita simples de 400 gramas com molho Guedes e molho vermelho.",
     ingredients: ["Batata frita 400 g", "Molho Guedes", "Molho vermelho"],
     price: 19.99,
-    image: acompanhamentos,
+    image: BatataSimples,
     category: "batatas",
   },
   {
@@ -303,7 +320,7 @@ export const products: ProductType[] = [
       "Molho vermelho",
     ],
     price: 19.99,
-    image: batatacompleta,
+    image: BatataCompleta,
     category: "batatas",
   },
   {
@@ -319,7 +336,7 @@ export const products: ProductType[] = [
       "Molho vermelho",
     ],
     price: 24.99,
-    image: batatacompleta,
+    image: BatataCompleta,
     category: "batatas",
   },
   {
@@ -328,7 +345,7 @@ export const products: ProductType[] = [
     description: "Coca-Cola em lata.",
     ingredients: ["Lata"],
     price: 6,
-    image: cocalata,
+    image: CocaLata,
     category: "bebidas",
   },
   {
@@ -337,7 +354,7 @@ export const products: ProductType[] = [
     description: "Coca-Cola Zero em lata.",
     ingredients: ["Lata", "Zero açúcar"],
     price: 6,
-    image: cocalatazero,
+    image: CocaLataZero,
     category: "bebidas",
   },
   {
@@ -346,7 +363,7 @@ export const products: ProductType[] = [
     description: "Guaraná em lata.",
     ingredients: ["Lata"],
     price: 6,
-    image: guaranalata,
+    image: GuaranaLata,
     category: "bebidas",
   },
   {
@@ -355,7 +372,7 @@ export const products: ProductType[] = [
     description: "Guaraná Zero em lata.",
     ingredients: ["Lata", "Zero açúcar"],
     price: 6,
-    image: guaranalatazero,
+    image: GuaranaLataZero,
     category: "bebidas",
   },
   {
@@ -364,7 +381,7 @@ export const products: ProductType[] = [
     description: "Coca-Cola Zero de 1 litro.",
     ingredients: ["1 litro", "Zero açúcar"],
     price: 9.99,
-    image: cocalitrozero,
+    image: CocaLitroZero,
     category: "bebidas",
   },
   {
@@ -373,7 +390,7 @@ export const products: ProductType[] = [
     description: "Coca-Cola de 1 litro.",
     ingredients: ["1 litro"],
     price: 9.99,
-    image: cocalitro,
+    image: CocaLitro,
     category: "bebidas",
   },
   {
@@ -382,7 +399,16 @@ export const products: ProductType[] = [
     description: "Guaraná de 1 litro.",
     ingredients: ["1 litro"],
     price: 9.99,
-    image: guaranalitro,
+    image: GuaranaLitro,
+    category: "bebidas",
+  },
+  {
+    id: 28,
+    name: "H2OH! Limoneto Lata",
+    description: "H2OH! Limoneto em lata 350 ml.",
+    ingredients: ["Lata 350 ml", "Zero açúcares"],
+    price: 7,
+    image: Limoneto,
     category: "bebidas",
   },
   {
@@ -391,7 +417,7 @@ export const products: ProductType[] = [
     description: "Shake de açaí da Na Brasa.",
     ingredients: ["Açaí"],
     price: 14.99,
-    image: shakeAcai,
+    image: ShakeAcai,
     category: "bebidas",
   },
   {
@@ -400,7 +426,7 @@ export const products: ProductType[] = [
     description: "Suco de morango preparado com leite.",
     ingredients: ["Morango", "Leite"],
     price: 14.99,
-    image: sucoMorangoLeite,
+    image: SucoMorangoLeite,
     category: "bebidas",
   },
   {
@@ -409,7 +435,7 @@ export const products: ProductType[] = [
     description: "Suco de morango.",
     ingredients: ["Morango"],
     price: 11.99,
-    image: sucoMorango,
+    image: SucoMorango,
     category: "bebidas",
   },
 ];

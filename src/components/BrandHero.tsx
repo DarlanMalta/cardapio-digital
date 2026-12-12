@@ -1,7 +1,6 @@
 import { MaterialCommunityIcons } from "@expo/vector-icons";
 import {
   Image,
-  ImageBackground,
   Pressable,
   StyleSheet,
   Text,
@@ -9,8 +8,8 @@ import {
   View,
 } from "react-native";
 
-import backgroundImage from "../../assets/images/BackGround.png";
-import burgerImage from "../../assets/images/Xburguer.png";
+import { Fragment } from "react";
+import BurgerImage from "../../assets/images/Cuiuduu.png";
 import {
   breakpoints,
   colors,
@@ -29,12 +28,7 @@ export default function BrandHero({ onExplore }: Props) {
   const isNarrow = width <= breakpoints.narrow;
   //TELA INICIAL MENU
   return (
-    <ImageBackground
-      source={backgroundImage}
-      style={styles.hero}
-      imageStyle={styles.backgroundImage}
-      resizeMode="cover"
-    >
+    <Fragment>
       <View style={styles.overlay} />
       <View style={[styles.content, isNarrow && styles.contentNarrow]}>
         <View style={[styles.topbar, isNarrow && styles.topbarNarrow]}>
@@ -97,7 +91,7 @@ export default function BrandHero({ onExplore }: Props) {
               01
             </Text>
             <Image
-              source={burgerImage}
+              source={BurgerImage}
               style={[styles.burger, isMobile && styles.burgerMobile]}
               resizeMode="contain"
               accessible
@@ -106,7 +100,7 @@ export default function BrandHero({ onExplore }: Props) {
           </View>
         </View>
       </View>
-    </ImageBackground>
+    </Fragment>
   );
 }
 
@@ -199,7 +193,7 @@ const styles = StyleSheet.create({
     flexDirection: "column",
     justifyContent: "center",
     paddingTop: 66,
-    paddingBottom: 24,
+    paddingBottom: 56,
   },
   mainNarrow: {
     paddingTop: 46,

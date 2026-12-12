@@ -8,6 +8,7 @@ import {
   View,
 } from "react-native";
 
+import ItemDestaque from "../../../assets/images/Supremo.png";
 import type { CampaignType } from "../../data/campaigns";
 import type { ProductType } from "../../data/products";
 import { breakpoints, colors, radius, spacing, typography } from "../../theme";
@@ -96,7 +97,7 @@ export default function FeaturedCampaign({
         <View style={styles.visualGlow} />
         <View style={styles.visualRing} />
         <Image
-          source={product.image}
+          source={ItemDestaque}
           style={styles.image}
           resizeMode="contain"
           accessible

@@ -11,7 +11,7 @@ import {
   useWindowDimensions,
   View,
 } from "react-native";
-import { isCoverImageCategory, type ProductType } from "../../data/products";
+import { type ProductType } from "../../data/products";
 import { breakpoints, colors, radius, spacing, typography } from "../../theme";
 import { formatIndex } from "../../utils/formatIndex";
 import { formatPrice } from "../../utils/formatPrice";
@@ -43,7 +43,6 @@ export default function ProductDetailsModal({
     return null;
   }
 
-  const useCoverImage = isCoverImageCategory(product.category);
   const showIngredients = product.category !== "bebidas";
 
   return (
@@ -109,7 +108,7 @@ export default function ProductDetailsModal({
               <Image
                 source={product.image}
                 style={styles.image}
-                resizeMode={useCoverImage ? "cover" : "contain"}
+                resizeMode="cover"
                 accessible
                 accessibilityLabel={`Imagem de ${product.name}`}
               />
