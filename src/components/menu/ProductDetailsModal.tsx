@@ -20,6 +20,8 @@ type Props = {
   product: ProductType | null;
   productIndex?: number;
   showNavigation?: boolean;
+  hasPrevious?: boolean;
+  hasNext?: boolean;
   visible: boolean;
   onClose: () => void;
   onPrevious: () => void;
@@ -30,6 +32,8 @@ export default function ProductDetailsModal({
   product,
   productIndex = 1,
   showNavigation = true,
+  hasPrevious = true,
+  hasNext = true,
   visible,
   onClose,
   onPrevious,
@@ -141,11 +145,14 @@ export default function ProductDetailsModal({
                 <View style={styles.navigation}>
                   <Pressable
                     onPress={onPrevious}
+                    disabled={!hasPrevious}
                     accessibilityRole="button"
                     accessibilityLabel="Produto anterior"
+                    accessibilityState={{ disabled: !hasPrevious }}
                     style={({ pressed }) => [
                       styles.navigationButton,
-                      pressed && styles.buttonPressed,
+                      !hasPrevious && styles.navigationButtonDisabled,
+                      pressed && hasPrevious && styles.buttonPressed,
                     ]}
                   >
                     <MaterialCommunityIcons
@@ -158,12 +165,15 @@ export default function ProductDetailsModal({
 
                   <Pressable
                     onPress={onNext}
+                    disabled={!hasNext}
                     accessibilityRole="button"
                     accessibilityLabel="Próximo produto"
+                    accessibilityState={{ disabled: !hasNext }}
                     style={({ pressed }) => [
                       styles.navigationButton,
                       styles.navigationButtonPrimary,
-                      pressed && styles.buttonPressed,
+                      !hasNext && styles.navigationButtonDisabled,
+                      pressed && hasNext && styles.buttonPressed,
                     ]}
                   >
                     <Text style={styles.navigationTextPrimary}>PRÓXIMO</Text>
@@ -355,6 +365,9 @@ const styles = StyleSheet.create({
   navigationButtonPrimary: {
     backgroundColor: colors.ember,
     borderColor: colors.emberStrong,
+  },
+  navigationButtonDisabled: {
+    opacity: 0.35,
   },
   navigationText: {
     color: colors.textOnPaper,

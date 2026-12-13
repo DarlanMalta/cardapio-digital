@@ -127,8 +127,11 @@ export default function Index() {
     const currentIndex = products.findIndex(
       (product) => product.id === selectedProduct.id,
     );
-    const nextIndex =
-      (currentIndex + direction + products.length) % products.length;
+    const nextIndex = currentIndex + direction;
+
+    if (nextIndex < 0 || nextIndex >= products.length) {
+      return;
+    }
 
     setSelectedProduct(products[nextIndex]);
   };
@@ -221,6 +224,15 @@ export default function Index() {
         product={selectedProduct}
         productIndex={selectedProductCategoryIndex}
         showNavigation={!isFeaturedSelected}
+        hasPrevious={
+          selectedProduct !== null &&
+          products.findIndex((p) => p.id === selectedProduct.id) > 0
+        }
+        hasNext={
+          selectedProduct !== null &&
+          products.findIndex((p) => p.id === selectedProduct.id) <
+            products.length - 1
+        }
         visible={selectedProduct !== null}
         onClose={() => {
           setSelectedProduct(null);

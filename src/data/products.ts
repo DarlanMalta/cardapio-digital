@@ -22,9 +22,9 @@ import ComboCuiudu from "../../assets/images/combos/combo-cuiudu.jpeg";
 import ComboRomeuJulieta from "../../assets/images/combos/combo-romeuejulieta.jpeg";
 import Cuiudu from "../../assets/images/CuiuduCardapio.png";
 import CuiuduTriplo from "../../assets/images/CuiuduTriplo.png";
-import Nabrasa from "../../assets/images/Nabrasa.png";
-import NabrasaRings from "../../assets/images/NabrasaRings.png";
+import Nabrasa from "../../assets/images/NaBrasa.png";
 import NabrasaPig from "../../assets/images/Pig.png";
+import Rings from "../../assets/images/Rings.png";
 import Salad from "../../assets/images/Salad.png";
 import Supremo from "../../assets/images/SupremoCardapio.png";
 export const categoryIds = ["burger", "combos", "batatas", "bebidas"] as const;
@@ -218,7 +218,7 @@ export const products: ProductType[] = [
   },
   {
     id: 9,
-    name: "Na Brasa Rings",
+    name: "Rings",
     description:
       "Pão de brioche, burguer de 145 gramas, cream cheese, onion rings, molho tarê e molho Guedes.",
     ingredients: [
@@ -230,7 +230,7 @@ export const products: ProductType[] = [
       "Molho Guedes",
     ],
     price: 21.99,
-    image: NabrasaRings,
+    image: Rings,
     category: "burger",
   },
   {
@@ -404,8 +404,8 @@ export const products: ProductType[] = [
   },
   {
     id: 28,
-    name: "H2OH! Limoneto Lata",
-    description: "H2OH! Limoneto em lata 350 ml.",
+    name: "H2OH Limoneto Lata",
+    description: "H2OH Limoneto em lata 350 ml.",
     ingredients: ["Lata 350 ml", "Zero açúcares"],
     price: 7,
     image: Limoneto,
