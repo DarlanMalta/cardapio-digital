@@ -22,7 +22,7 @@ import ComboCuiudu from "../../assets/images/combos/combo-cuiudu.jpeg";
 import ComboRomeuJulieta from "../../assets/images/combos/ComboRomeuJulieta.png";
 import Cuiudu from "../../assets/images/CuiuduCardapio.png";
 import CuiuduTriplo from "../../assets/images/CuiuduTriplo.png";
-import Nabrasa from "../../assets/images/NaBrasa.png";
+import Nabrasa from "../../assets/images/Nabrasa.png";
 import NabrasaPig from "../../assets/images/Pig.png";
 import Rings from "../../assets/images/Rings.png";
 import Salad from "../../assets/images/Salad.png";
