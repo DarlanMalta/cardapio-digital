@@ -19,7 +19,7 @@ import Brasaguete from "../../assets/images/Brasaguete.png";
 import Caribe from "../../assets/images/Caribe.png";
 import NabrasaCheese from "../../assets/images/Cheese.png";
 import ComboCuiudu from "../../assets/images/combos/combo-cuiudu.jpeg";
-import ComboRomeuJulieta from "../../assets/images/combos/combo-romeuejulieta.jpeg";
+import ComboRomeuJulieta from "../../assets/images/combos/ComboRomeuJulieta.png";
 import Cuiudu from "../../assets/images/CuiuduCardapio.png";
 import CuiuduTriplo from "../../assets/images/CuiuduTriplo.png";
 import Nabrasa from "../../assets/images/NaBrasa.png";
